@@ -1,0 +1,4 @@
+interface:
+  display_name: "场景英语语料库"
+  short_description: "把英语场景口播整理成固定交付版式语料库"
+  default_prompt: "Use $scene-english-corpus to convert my Feishu English scene script into the delivered corpus format."
